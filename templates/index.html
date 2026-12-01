@@ -4,15 +4,17 @@
 
 <head>
     
-    <script src="static/script.js" defer> </script>
+   <script src="{{ url_for('static', filename='script.js') }}" defer></script>
 
     <title>Parallel</title>
+    
 </head>
 
 <body>
-    <input type="file" id="fileInput" accept="image/*">
 
-    <img id="preview" width="300">
+    <input type="file" accept=".txt" id="textInput">
+
+    <pre id="output"> </pre>
 
 </body>
 
